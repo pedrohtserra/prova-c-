@@ -9,6 +9,9 @@ Content-Type: application/json
     "descricao": "Trocar memórias"
 }
 
+### Alterar
+PATCH  http://localhost:5000/api/chamado/alterar/{id}
+
 ### Listar todos os chamados não resolvidos
 GET http://localhost:5000/api/chamado/naoresolvidos
 
