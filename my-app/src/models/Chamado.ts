@@ -1,4 +1,4 @@
-export interface Cadastro {
+export interface Chamado {
     id?: number;
     descricao: string;
     criadoEm?: string;

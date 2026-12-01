@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Livro } from "../../models/Chamado";
+import { Chamado } from "../../models/Chamado";
 import axios from "axios";
 
 function CadastrarChamado() {
