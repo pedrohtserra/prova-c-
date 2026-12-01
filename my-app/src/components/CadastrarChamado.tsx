@@ -14,7 +14,7 @@ function CadastrarChamado() {
 
     async function enviarChamadoAPI() {
         const chamado: Chamado = {
-            status = "Aberto"
+            status
         }
 
         try {
@@ -28,7 +28,7 @@ function CadastrarChamado() {
     return (
         <div>
             <form onSubmit={submeterChamado}>
-                <h1>Cadastrar Aberto</h1>
+                <h1>Chamado Aberto</h1>
             </form>
         </div>
     );
